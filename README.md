@@ -39,3 +39,16 @@ Uma arquitetura elástica, distribuída em duas zonas de disponibilidade, com se
 
 1. O navegador resolve o domínio da loja no **Route 53**[cite: 1].
 2. A requisição chega ao **CloudFront**, com o
+
+## 4. Integrantes
+
+coloca o nome da gente!
+
+- Maria eduarda silva de oliveira - 01831554
+- Maria Eduarda da Conceição Souza -01810116
+- Paulo Rafael Brandão Santos-01810185
+- Hercilio de Sena Sales-
+- 01817900
+- Maria Fernanda da Silva Costa -01744866
+- Kauê Pimentel dos Santos Costa-01775988
+- Kelly Ferreira da Silva-01832940
