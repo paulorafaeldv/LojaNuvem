@@ -10,9 +10,9 @@ Projeto final da disciplina de **Computação em Nuvem** (*Arquitetura de Softwa
 
 Uma loja virtual precisa estar disponível 24 horas por dia e enfrenta três desafios principais:
 
-1. **Picos de demanda:** Promoções e datas como a Black Friday multiplicam o tráfego em poucas horas. Servidores dimensionados para o pico ficam ociosos no resto do ano[cite: 1].
+1. **Picos de demanda:** Promoções e datas como a Black Friday multiplicam o tráfego em poucas horas. Servidores dimensionados para o pico ficam ociosos no resto do ano.
 2. **Dados sensíveis:** Cadastros de clientes e pedidos exigem controle de acesso, criptografia e atenção à LGPD.
-3. **Disponibilidade:** Cada minuto fora do ar significa vendas perdidas[cite: 1]. Uma falha de hardware não pode derrubar a loja.
+3. **Disponibilidade:** Cada minuto fora do ar significa vendas perdidas. Uma falha de hardware não pode derrubar a loja.
 
 ---
 
