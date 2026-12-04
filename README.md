@@ -42,8 +42,6 @@ Uma arquitetura elástica, distribuída em duas zonas de disponibilidade, com se
 
 ## 4. Integrantes
 
-coloca o nome da gente!
-
 - Maria eduarda silva de oliveira - 01831554
 - Maria Eduarda da Conceição Souza -01810116
 - Paulo Rafael Brandão Santos-01810185
